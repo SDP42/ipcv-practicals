@@ -2,32 +2,29 @@
 
 Image Processing and Computer Vision (IPCV) lab practicals, written as Jupyter notebooks using Python, OpenCV, NumPy and Matplotlib.
 
-## Experiments
+## Final practicals — [`IPCV_Practicals_Final/`](IPCV_Practicals_Final)
 
-| Notebook | Topic |
+| Exp | Notebook |
 | --- | --- |
-| [pointprocessing.ipynb](pointprocessing.ipynb) | Point processing: negative, thresholding, log and power-law transforms |
-| [averagingfilterpractice.ipynb](averagingfilterpractice.ipynb) | Averaging (mean) filter |
-| [averagingmedianfilter.ipynb](averagingmedianfilter.ipynb) | Averaging vs. median filtering for noise removal |
-| [highpassfilter.ipynb](highpassfilter.ipynb) | High-pass filtering / sharpening |
-| [ideallowpasstypes.ipynb](ideallowpasstypes.ipynb) | Frequency-domain low-pass filters (Ideal, Butterworth, Gaussian) |
-| [Experiment_7_Line_Detection.ipynb](Experiment_7_Line_Detection.ipynb) | Experiment 7: line detection in various directions |
+| 1 | [Basics](IPCV_Practicals_Final/Exp_01_Basics.ipynb) |
+| 2 | [Point Processing](IPCV_Practicals_Final/Exp_02_Point_Processing.ipynb) |
+| 3 | [Low Pass Filters](IPCV_Practicals_Final/Exp_03_Low_Pass_Filters.ipynb) |
+| 4 | [High Pass Filters](IPCV_Practicals_Final/Exp_04_High_Pass_Filters.ipynb) |
+| 5 | [Histogram](IPCV_Practicals_Final/Exp_05_Histogram.ipynb) |
+| 6 | [Ideal Filter Types](IPCV_Practicals_Final/Exp_06_Ideal_Filter_Types.ipynb) |
+| 7 | [Line Detection](IPCV_Practicals_Final/Exp_07_Line_Detection.ipynb) |
+| 8 | [Prewitt and Sobel Filtering](IPCV_Practicals_Final/Exp_08_Prewitt_and_Sobel_Filtering.ipynb) |
+| 10 | [Dilation and Erosion](IPCV_Practicals_Final/Exp_10_Dilation_and_Erosion.ipynb) |
 
-### Practice
+## Extra practice — [`Extra_Practice/`](Extra_Practice)
 
-| Notebook | Topic |
-| --- | --- |
-| [practice/exp1basics.ipynb](practice/exp1basics.ipynb) | Basics: reading, displaying and converting images |
-| [practice/pointprocessing.ipynb](practice/pointprocessing.ipynb) | Point processing |
-| [practice/histogram.ipynb](practice/histogram.ipynb) | Histogram and histogram equalization |
-| [practice/lowpassfilters.ipynb](practice/lowpassfilters.ipynb) | Low-pass filters |
-| [practice/highpassfilter.ipynb](practice/highpassfilter.ipynb) | High-pass filters |
+Additional practice notebooks (averaging, median, high-pass and point-processing filters).
 
 ## Setup
 
 ```bash
-pip install opencv-contrib-python numpy matplotlib jupyter
+pip install opencv-contrib-python numpy matplotlib pandas jupyter
 jupyter notebook
 ```
 
-The notebooks read the sample images in this repository. If you clone it somewhere else, update the path passed to `cv2.imread(...)` to point to your copy of the image.
+The notebooks read `sample_image.jpeg` (and `IMG_2191.JPG`) from the `IPCV_Practicals_Final` folder using relative paths, so run them from inside their own folder.

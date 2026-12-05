@@ -16,10 +16,6 @@ Image Processing and Computer Vision (IPCV) lab practicals, written as Jupyter n
 | 8 | [Prewitt and Sobel Filtering](IPCV_Practicals_Final/Exp_08_Prewitt_and_Sobel_Filtering.ipynb) |
 | 10 | [Dilation and Erosion](IPCV_Practicals_Final/Exp_10_Dilation_and_Erosion.ipynb) |
 
-## Extra practice — [`Extra_Practice/`](Extra_Practice)
-
-Additional practice notebooks (averaging, median, high-pass and point-processing filters).
-
 ## Setup
 
 ```bash

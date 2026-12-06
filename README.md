@@ -14,6 +14,7 @@ Image Processing and Computer Vision (IPCV) lab practicals, written as Jupyter n
 | 6 | [Ideal Filter Types](IPCV_Practicals_Final/Exp_06_Ideal_Filter_Types.ipynb) |
 | 7 | [Line Detection](IPCV_Practicals_Final/Exp_07_Line_Detection.ipynb) |
 | 8 | [Prewitt and Sobel Filtering](IPCV_Practicals_Final/Exp_08_Prewitt_and_Sobel_Filtering.ipynb) |
+| 9 | [Geometric Operations (translation, rotation, scaling, reflection, shearing)](IPCV_Practicals_Final/Exp_09_Operations.ipynb) |
 | 10 | [Dilation and Erosion](IPCV_Practicals_Final/Exp_10_Dilation_and_Erosion.ipynb) |
 | 11 | [Difference of Gaussians (DoG)](IPCV_Practicals_Final/Exp_11_DoG.ipynb) |
 

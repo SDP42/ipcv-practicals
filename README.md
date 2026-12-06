@@ -15,6 +15,7 @@ Image Processing and Computer Vision (IPCV) lab practicals, written as Jupyter n
 | 7 | [Line Detection](IPCV_Practicals_Final/Exp_07_Line_Detection.ipynb) |
 | 8 | [Prewitt and Sobel Filtering](IPCV_Practicals_Final/Exp_08_Prewitt_and_Sobel_Filtering.ipynb) |
 | 10 | [Dilation and Erosion](IPCV_Practicals_Final/Exp_10_Dilation_and_Erosion.ipynb) |
+| 10 | [Difference of Gaussians (DoG)](IPCV_Practicals_Final/EXP_10_DOG.ipynb) |
 
 ## Setup
 
@@ -23,4 +24,4 @@ pip install opencv-contrib-python numpy matplotlib pandas jupyter
 jupyter notebook
 ```
 
-The notebooks read `sample_image.jpeg` (and `IMG_2191.JPG`) from the `IPCV_Practicals_Final` folder using relative paths, so run them from inside their own folder.
+The notebooks read `sample_image.jpeg` (and `IMG_2190.JPG`, `IMG_2191.JPG`) from the `IPCV_Practicals_Final` folder using relative paths, so run them from inside their own folder.
